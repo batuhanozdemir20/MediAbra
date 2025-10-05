@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">MediAbra</string>
+    <string name="channel_name">Kanal_1</string>
+    <string name="channel_description">Bildirim Kanalı</string>
+</resources>
